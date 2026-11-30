@@ -1179,7 +1179,10 @@ section.about h2 {
 .bn_img {
     width: 200px;
     height: 200px;
-	position:relative;
+}
+.bn_img img {
+    width: 100%;
+    height: auto;
 }
 @media screen and (max-width: 1000px) {
 /* 構造 */
