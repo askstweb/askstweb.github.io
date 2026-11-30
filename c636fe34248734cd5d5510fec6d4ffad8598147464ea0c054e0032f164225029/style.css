@@ -1762,6 +1762,9 @@ section.about:before {
 .position {
 	margin: 8px 0 15px 0;
 }
+	.bn_img {
+    height: 30vw;
+}
 }/*end*/
  @media screen and (max-width: 768px) {
 section.about h2 {
@@ -2048,5 +2051,8 @@ section.works h3 {
 }
 .career_box:before {
 	left: 6vw;
+}
+	.bn_img {
+    height: auto;
 }
 }/*end*/
