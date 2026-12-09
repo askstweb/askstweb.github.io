@@ -1102,6 +1102,9 @@ section.works {
 	position: relative;
 	margin-bottom: 30px;
 }
+.design_wrap .works_box {
+	width: 41%;
+}
 .works_box a {
 	position: absolute;
 	width: 100%;
