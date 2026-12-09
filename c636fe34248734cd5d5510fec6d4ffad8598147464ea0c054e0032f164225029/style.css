@@ -1753,7 +1753,7 @@ section.about:before {
 	width: 100%;
 }
 .works_box {
-	width: 50%;
+	width: 50% !important;
 }
 .skill_wrap {
 	width: 50%;
@@ -2030,7 +2030,7 @@ section.works h3 {
 	display: block;
 }
 .works_box {
-	width:100%;
+	width:100% !important;
 	padding-top: 0;
 }
 .career_detail {
