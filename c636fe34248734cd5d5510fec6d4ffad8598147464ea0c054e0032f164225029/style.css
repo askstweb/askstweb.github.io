@@ -345,11 +345,12 @@ opacity: 0;
 .line-baloon {
     position: relative;
     display: inline-block;
-    padding: 12px 18px;
+    padding: 8px 10px;
     background-color: #06c755;
     color: #fff;
     border-radius: 8px;
     margin-bottom: 16px;
+    font-size: 12px;
 }
 .line-baloon::after {
   content: "";
@@ -362,6 +363,12 @@ opacity: 0;
 }
 .line-stamp a {
     display: block;
+	transition:.3s;
+}
+.line-stamp a:hover {
+opacity: 0.60; /* opera  firefox safari */
+	filter: alpha(opacity=60); /* ie */
+	-ms-filter: "alpha( opacity=60 )";
 }
 .line-stamp img {
     width: 100%;
