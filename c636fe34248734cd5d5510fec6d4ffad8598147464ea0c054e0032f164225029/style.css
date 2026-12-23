@@ -1821,6 +1821,10 @@ section.about:before {
 }
 }/*end*/
  @media screen and (max-width: 768px) {
+	 .line-stamp {
+    width: 15vw;
+		 right: 10px;
+	 }
 section.about h2 {
 	padding-top: 0;
 }
@@ -1837,6 +1841,16 @@ section.about:before {
 }
 }
 @media screen and (max-width: 599px) {
+	.line-stamp {
+    width: 20vw;
+		    bottom: 10px;
+	}
+	.line-baloon {
+    padding: 5px 8px;
+    margin-bottom: 10px;
+    font-size: 10px;
+    text-align: center;
+}
 #header {
 	margin-top: 0;
 	height: 50px;
