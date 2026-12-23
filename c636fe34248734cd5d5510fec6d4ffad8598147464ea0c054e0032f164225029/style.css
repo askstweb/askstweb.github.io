@@ -329,6 +329,18 @@ footer {
     right: 0;
     width: 150px;
 	z-index: 10;
+
+	
+opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px); /* 少し下から上がってくる動き */
+  transition: opacity 0.6s ease, transform 0.6s ease, visibility 0.6s ease;
+}
+
+.line-stamp.is-show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
 }
 .line-baloon {
     position: relative;
