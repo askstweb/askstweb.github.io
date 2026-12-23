@@ -326,7 +326,7 @@ footer {
 .line-stamp {
     position: fixed;
     bottom: 40px;
-    right: 0;
+    right: 20px;
     width: 150px;
 	z-index: 10;
 
