@@ -513,14 +513,28 @@
             PORTFORIO All rights reserved. </a></p>
       </div>
     </footer>
-
+</div>
     <!--ページ内スクロール-->
     <script type="text/javascript" src="js/scrollsmoothly.js"></script>
     <!--/ページ内スクロール-->
     <script src="lightbox2/js/lightbox-plus-jquery.min.js"></script>
     <script src="lightbox2/js/lightbox.min.js"></script>
 
-  </div>
+   <script> 
+window.addEventListener('scroll', () => {
+  const lineStamp = document.querySelector('.line-stamp');
+  if (!lineStamp) return;
+
+  if (window.scrollY > 200) {
+    lineStamp.classList.add('is-show');
+  } else {
+    lineStamp.classList.remove('is-show');
+  }
+});
+</script>
+
+    
+  
 </body>
 
 </html>
