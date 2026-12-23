@@ -329,6 +329,9 @@ footer {
     right: 0;
     width: 150px;
 }
+.line-stamp a {
+    display: block;
+}
 .line-stamp img {
     width: 100%;
     height: auto;
