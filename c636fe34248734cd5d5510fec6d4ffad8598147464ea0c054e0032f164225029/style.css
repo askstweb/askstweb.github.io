@@ -328,6 +328,25 @@ footer {
     bottom: 40px;
     right: 0;
     width: 150px;
+	z-index: 10;
+}
+.line-baloon {
+    position: relative;
+    display: inline-block;
+    padding: 12px 18px;
+    background-color: #06c755;
+    color: #fff;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+.line-baloon::after {
+  content: "";
+  position: absolute;
+  top: 100%;        /* 吹き出しのすぐ下に配置 */
+  left: 50%;        /* 横方向の中央 */
+  transform: translateX(-50%);
+  border: 10px solid transparent;
+  border-top-color: #06c755; /* 吹き出しと同じ背景色にする */
 }
 .line-stamp a {
     display: block;
